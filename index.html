@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A demo business storefront for apparel and travel goods.">
+  <title>Northline Store — Apparel & Travel Goods</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-left" aria-label="Shop categories">
+      <button class="nav-link is-active" data-category="All">Shop all</button>
+      <button class="nav-link" data-category="Apparel">Apparel</button>
+      <button class="nav-link" data-category="Travel">Luggage &amp; Travel</button>
+    </nav>
+    <a class="logo" href="#" aria-label="Northline home"><span class="logo-mark"></span>Northline</a>
+    <div class="nav-right">
+      <label class="search-box">
+        <span class="sr-only">Search products</span>
+        <input id="searchInput" type="search" placeholder="Search">
+      </label>
+      <button class="text-button" id="wishlistButton">Wishlist <span id="wishlistCount">0</span></button>
+      <button class="text-button" id="bagButton">Bag <span id="bagCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Demo storefront · Easy to update</p>
+      <div class="hero-grid">
+        <h1>Everyday<br>essentials,</h1>
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-product">
+            <span>NL</span>
+          </div>
+        </div>
+        <h1 class="hero-accent"><em>made<br>simple.</em></h1>
+      </div>
+      <div class="hero-bottom">
+        <p>Apparel and travel goods in one clean shop. Replace the sample products in <code>products.json</code> with your own.</p>
+        <a class="pill-button" href="#collection">Shop the collection →</a>
+      </div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Featured</p>
+          <h2>The collection</h2>
+        </div>
+        <p id="resultCount" class="muted"></p>
+      </div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>No products match that search.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Just added</p>
+          <h2>New arrivals</h2>
+        </div>
+      </div>
+      <div id="newGrid" class="product-grid compact"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Budget friendly</p>
+          <h2>Shop by price</h2>
+        </div>
+      </div>
+      <div class="price-grid">
+        <button class="price-tile" data-max-price="50">
+          <span>Under $50</span>
+          <small>Everyday picks</small>
+        </button>
+        <button class="price-tile rust" data-max-price="100">
+          <span>Under $100</span>
+          <small>More room to choose</small>
+        </button>
+        <button class="price-tile dark" data-max-price="">
+          <span>View all</span>
+          <small>Clear price filter</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="section trust-grid">
+      <article>
+        <h3>Simple catalogue</h3>
+        <p>Products, prices, categories, and colours live in one editable data file.</p>
+      </article>
+      <article>
+        <h3>Free hosting</h3>
+        <p>This static site is hosted on GitHub Pages, with no separate hosting bill.</p>
+      </article>
+      <article>
+        <h3>Ready to customise</h3>
+        <p>Change the brand, products, prices, and colours as your business takes shape.</p>
+      </article>
+    </section>
+
+    <section class="slogan">
+      <p>Clean design.<br><em>Clear prices.</em><br>Easy updates.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="logo footer-logo" href="#"><span class="logo-mark"></span>Northline</a>
+      <p>A demo storefront you can turn into your own shop.</p>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <button class="footer-link" data-category="All">All products</button>
+      <button class="footer-link" data-category="Apparel">Apparel</button>
+      <button class="footer-link" data-category="Travel">Luggage &amp; Travel</button>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <p>Shipping</p>
+      <p>Returns</p>
+      <p>Contact</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

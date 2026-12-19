@@ -1,0 +1,125 @@
+[
+    {
+        "category": "Apparel",
+        "colors": [
+            "#171512",
+            "#f3eadc",
+            "#7a8b6f",
+            "#b5502a"
+        ],
+        "compareAt": 78,
+        "gradient": "linear-gradient(145deg, #d8c5a5, #8a6a4a)",
+        "id": "classic-polo",
+        "initials": "CP",
+        "name": "Classic Polo Shirt",
+        "newArrival": false,
+        "price": 39
+    },
+    {
+        "category": "Travel",
+        "colors": [
+            "#20242a",
+            "#6d7682",
+            "#b5502a"
+        ],
+        "compareAt": 178,
+        "gradient": "linear-gradient(145deg, #39424e, #11161d)",
+        "id": "travel-trolley",
+        "initials": "TT",
+        "name": "Cabin Travel Trolley",
+        "newArrival": true,
+        "price": 89
+    },
+    {
+        "category": "Apparel",
+        "colors": [
+            "#f3eadc",
+            "#a8b8a2",
+            "#7b93a8"
+        ],
+        "compareAt": 98,
+        "gradient": "linear-gradient(145deg, #e7ddc9, #9aa98f)",
+        "id": "linen-shirt",
+        "initials": "LS",
+        "name": "Relaxed Linen Shirt",
+        "newArrival": true,
+        "price": 49
+    },
+    {
+        "category": "Travel",
+        "colors": [
+            "#171512",
+            "#5d5147",
+            "#31556b"
+        ],
+        "compareAt": 138,
+        "gradient": "linear-gradient(145deg, #6d5b49, #2d241d)",
+        "id": "everyday-backpack",
+        "initials": "EB",
+        "name": "Everyday Backpack",
+        "newArrival": false,
+        "price": 69
+    },
+    {
+        "category": "Apparel",
+        "colors": [
+            "#b5502a",
+            "#e5d5ba",
+            "#39424e"
+        ],
+        "compareAt": 118,
+        "gradient": "linear-gradient(145deg, #c46a42, #71351f)",
+        "id": "knit-sweatshirt",
+        "initials": "KS",
+        "name": "Soft Knit Sweatshirt",
+        "newArrival": true,
+        "price": 59
+    },
+    {
+        "category": "Travel",
+        "colors": [
+            "#4a3525",
+            "#171512",
+            "#7a8b6f"
+        ],
+        "compareAt": 158,
+        "gradient": "linear-gradient(145deg, #8a684c, #3d2b1f)",
+        "id": "weekender-bag",
+        "initials": "WB",
+        "name": "Weekender Duffel Bag",
+        "newArrival": false,
+        "price": 79
+    },
+    {
+        "category": "Apparel",
+        "colors": [
+            "#ffffff",
+            "#171512",
+            "#b5502a",
+            "#31556b",
+            "#7a8b6f"
+        ],
+        "compareAt": 58,
+        "gradient": "linear-gradient(145deg, #efe4d2, #b7a487)",
+        "id": "cotton-tee",
+        "initials": "CT",
+        "name": "Heavy Cotton T-Shirt",
+        "newArrival": false,
+        "price": 29
+    },
+    {
+        "category": "Travel",
+        "colors": [
+            "#39424e",
+            "#b5502a",
+            "#e5d5ba"
+        ],
+        "compareAt": 70,
+        "gradient": "linear-gradient(145deg, #65717e, #252d36)",
+        "id": "laptop-sleeve",
+        "initials": "LP",
+        "name": "Padded Laptop Sleeve",
+        "newArrival": true,
+        "price": 35
+    }
+]
